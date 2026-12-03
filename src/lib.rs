@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-legacy-application-support: legacy application support component model.
 //!
 //! Real implementation: supports, events, validation, deterministic storage.
