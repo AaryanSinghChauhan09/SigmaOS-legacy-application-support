@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-legacy-application-support — CLI over the persistent support store.
 //!
 //! Commands:
