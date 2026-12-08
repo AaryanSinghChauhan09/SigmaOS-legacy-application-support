@@ -8,3 +8,7 @@ description = "SigmaOS legacy-application-support component - compatibility"
 [lib]
 name = "legacy_application_support"
 path = "src/lib.rs"
+
+[[bin]]
+name = "SigmaOS-legacy-application-support"
+path = "src/main.rs"
