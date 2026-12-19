@@ -1,6 +1,6 @@
 ---
 name: sigmaos-legacy-application-support-maintenance
-description: Maintain SigmaOS-legacy-application-support (system): Legacy Application Support
+description: "Maintain SigmaOS-legacy-application-support (system): Legacy Application Support"
 ---
 
 # SigmaOS-legacy-application-support Maintenance & Parity Skill
