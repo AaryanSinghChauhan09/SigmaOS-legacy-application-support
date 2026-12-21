@@ -7,7 +7,7 @@ description = "Legacy Application Support"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-legacy-application-support", "sigmaos-legacy-application-support"]
 depends_on = []
 
 [maturity]
