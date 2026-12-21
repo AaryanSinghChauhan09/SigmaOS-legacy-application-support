@@ -4,7 +4,7 @@ Legacy Application Support
 
 ## Overview
 
-`SigmaOS-legacy-application-support` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-legacy-application-support` — Legacy Application Support. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
