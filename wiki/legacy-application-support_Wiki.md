@@ -4,7 +4,7 @@ Legacy Application Support
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `SigmaOS-legacy-application-support`, `sigmaos-legacy-application-support`
 - **Maturity:** Implemented
 - **Language:** rust
 
