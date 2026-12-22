@@ -1,6 +1,6 @@
 # SigmaOS-legacy-application-support
 
-- **Description:** Legacy Application Support
+- **Description:** 32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~131 non-empty LOC
 - **Tests:** `tests/` present

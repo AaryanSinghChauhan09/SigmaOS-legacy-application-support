@@ -1,10 +1,10 @@
 # SigmaOS-legacy-application-support
 
-Legacy Application Support
+32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation.
 
 ## Overview
 
-`SigmaOS-legacy-application-support` — Legacy Application Support. It follows the fleet-wide
+`SigmaOS-legacy-application-support` — 32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

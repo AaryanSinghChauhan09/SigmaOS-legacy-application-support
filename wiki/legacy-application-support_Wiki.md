@@ -1,6 +1,6 @@
 # SigmaOS-legacy-application-support Component Wiki
 
-Legacy Application Support
+32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation.
 
 ## Component contract
 

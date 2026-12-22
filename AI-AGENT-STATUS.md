@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-legacy-application-support
-- **Description:** Legacy Application Support
+- **Description:** 32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation.
 - **Implementation:** Rust — 3 source file(s), ~141 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

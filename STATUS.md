@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Legacy Application Support
+- **Description:** 32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-legacy-application-support` · Version `0.1.0` · Kind `compatibility` · Category `Compatibility`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
