@@ -3,7 +3,7 @@ name = "SigmaOS-legacy-application-support"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Legacy Application Support"
+description = "32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation."
 
 [lib]
 name = "legacy_application_support"
